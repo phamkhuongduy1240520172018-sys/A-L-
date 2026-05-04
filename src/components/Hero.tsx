@@ -25,16 +25,6 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center text-center px-6 max-w-5xl">
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.6 }}
-          className="liquid-glass rounded-full px-1 py-1 flex items-center gap-3 mb-10 pr-4 pl-1"
-        >
-          <span className="bg-white text-black rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider">New</span>
-          <span className="text-white/80 text-xs font-medium font-body">Introducing AI-powered web design.</span>
-        </motion.div>
-
         <BlurText
           text="A Lũ Foto"
           className="text-6xl md:text-7xl lg:text-[6.5rem] font-heading italic text-white leading-[0.85] tracking-tight max-w-4xl"
